@@ -1,6 +1,9 @@
 Changelog
 =========
 
+9.1-dev0 - (unreleased)
+---------------------------
+
 9.0 - (2026-12-23)
 ---------------------------
 * Breaking: Remove legacy captcha browser views and REST API endpoints and add
