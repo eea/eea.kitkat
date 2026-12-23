@@ -1,6 +1,12 @@
 Changelog
 =========
 
+9.0 - (2026-12-23)
+---------------------------
+* Breaking: Remove legacy captcha browser views and REST API endpoints and add
+  upgrade step to clean up legacy captcha registry records.
+  [jladage, avoinea]
+
 8.5 - (2026-07-13)
 ---------------------------
 * Change: fix: SonarQube report - refs #305404
