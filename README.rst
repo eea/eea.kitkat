@@ -12,6 +12,17 @@ The eea.kitkat Plone add-on is a backend support for `volto-eea-kitkat <https://
 
 .. contents::
 
+Upgrade
+=======
+**9.0 (Breaking)**
+
+- Friendly Captcha browser views (``@@captcha-controlpanel``,
+  ``@@captcha-verify``) and REST API endpoints (``@captchaverify``,
+  ``@captchakey``) were removed from ``eea.kitkat``
+- Run pending upgrades on ``eea.kitkat`` to remove the legacy captcha registry
+  records (if your site used them, migrate or back up the Friendly Captcha
+  settings before running the ``eea.kitkat`` upgrade)
+
 Included Plone Add-ons
 ======================
 

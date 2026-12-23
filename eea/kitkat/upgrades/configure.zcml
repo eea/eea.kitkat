@@ -132,5 +132,17 @@
 
   </genericsetup:upgradeSteps>
 
+  <genericsetup:upgradeSteps
+    source="8.0"
+    destination="9.0"
+    profile="eea.kitkat:default">
+
+    <genericsetup:upgradeDepends
+      title="Cleanup legacy captcha registry records"
+      import_steps="plone.app.registry"
+      />
+
+  </genericsetup:upgradeSteps>
+
 </configure>
 

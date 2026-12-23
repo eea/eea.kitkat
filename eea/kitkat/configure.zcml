@@ -17,8 +17,6 @@
 
 
   <include file="profiles.zcml" />
-  <include package=".browser" />
-  <include package=".restapi" />
   <include package=".upgrades" />
 
 </configure>
