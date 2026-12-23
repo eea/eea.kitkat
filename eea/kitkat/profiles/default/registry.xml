@@ -1,5 +1,9 @@
 <registry>
-    <records interface="eea.kitkat.browser.captcha.ICaptchaSettings" />
+    <!-- Clean up old records - Captcha removed -->
+    <record name="eea.kitkat.browser.captcha.ICaptchaSettings.server" interface="eea.kitkat.browser.captcha.ICaptchaSettings" field="server" remove="True" />
+    <record name="eea.kitkat.browser.captcha.ICaptchaSettings.username" interface="eea.kitkat.browser.captcha.ICaptchaSettings" field="username" remove="True" />
+    <record name="eea.kitkat.browser.captcha.ICaptchaSettings.password" interface="eea.kitkat.browser.captcha.ICaptchaSettings" field="password" remove="True" />
+    <record name="eea.kitkat.browser.captcha.ICaptchaSettings.timeout" interface="eea.kitkat.browser.captcha.ICaptchaSettings" field="timeout" remove="True" />
 
     <!-- Clean up old records - Moved to eea.api.controlpanel -->
     <record name="eea.kitkat.interfaces.IEEAVersionsBackend.date" interface="eea.kitkat.interfaces.IEEAVersionsBackend" field="date" remove="True" />

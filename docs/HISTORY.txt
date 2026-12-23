@@ -1,8 +1,11 @@
 Changelog
 =========
 
-8.6-dev0 - (unreleased)
+9.0-dev0 - (unreleased)
 ---------------------------
+* Breaking: Remove legacy captcha browser views and REST API endpoints and add
+  upgrade step to clean up legacy captcha registry records.
+  [jladage, avoinea]
 
 8.5 - (2026-07-13)
 ---------------------------
